@@ -1,22 +1,49 @@
-# 🧠 Engenharia de IA
+<p align="center">
+  <img src="https://cdn.simpleicons.org/langchain/8B5CF6" width="96" alt="Engenharia de IA">
+</p>
 
-Aqui guardo o que vou estudando na formação [**Engenharia de IA** da Alura](https://www.alura.com.br): anotações, exercícios e projetos, separados por nível. É um caderno de estudos, então nada aqui é definitivo.
+<h1 align="center">Engenharia de IA</h1>
 
-Agora estou no **Nível 1**, mexendo com LangChain.
+<p align="center">
+
+![linguagem](https://img.shields.io/badge/linguagem-Python-3776AB?logo=python&logoColor=white)
+![stack](https://img.shields.io/badge/stack-LangChain-1C3C3C?logo=langchain&logoColor=white)
+![status](https://img.shields.io/badge/status-estudo-8B5CF6)
+
+</p>
+
+> Anotações, exercícios e projetos desenvolvidos durante a formação em Engenharia de IA.
+
+> [!NOTE]
+> Conteúdo da formação [Engenharia de IA](https://www.alura.com.br) da Alura, organizado por nível.
 
 ## Trilha
 
-- **[Base](./00-base)**: primeiros passos em programação para IA ✅
-- **[Nível 1](./01-nivel-1-agentes-rag)**: agentes inteligentes com RAG 🚧
-- **[Nível 2](./02-nivel-2-ml-deep-learning-fine-tuning)**: machine learning, deep learning e fine tuning
-- **[Nível 3](./03-nivel-3-mlops)**: MLOps, ou seja, IA rodando em produção
+| Nível | Conteúdo | Status |
+| --- | --- | --- |
+| Base | Pensamento computacional e Python | Concluído |
+| Nível 1 | LangChain, RAG, LangGraph, protocolos de agentes (MCP, A2A), clusterização e NLP | Em andamento |
+| Nível 2 | Redes neurais com PyTorch, RNNs, CNNs, Transformers, modelos de difusão e Hugging Face | — |
+| Nível 3 | MLOps: MLFlow, observabilidade com LangFuse, CI para LLMs e pipelines em cloud | — |
 
-## Projetos
+## Estrutura
 
-| Projeto | O que é | Módulo |
-|---|---|---|
-| [travel-itinerary](./01-nivel-1-agentes-rag/01-langchain-e-python/travel-itinerary) | Gera roteiros de viagem com LangChain e um LLM local | Nível 1 · LangChain e Python |
+| Diretório | Descrição |
+| --- | --- |
+| `01-nivel-1-agentes-rag/01-langchain-e-python/travel-itinerary/` | Gerador de roteiros de viagem com LangChain e um LLM local |
 
-## Como está organizado
+## Como executar
 
-Cada nível tem uma pasta com a lista de módulos. Um módulo só ganha pasta própria quando tem alguma anotação ou código. Cada projeto é independente e tem seu próprio `pyproject.toml` (uso o [uv](https://docs.astral.sh/uv/)).
+Cada projeto é independente e tem o próprio `pyproject.toml`, gerenciado com o [uv](https://docs.astral.sh/uv/):
+
+```bash
+cd caminho/do/projeto
+uv sync
+uv run python caminho/do/script.py
+```
+
+## Autoria
+
+Desenvolvido por **Antonio Santana**.
+
+[LinkedIn](https://www.linkedin.com/in/antoniosgn/) · [GitHub](https://github.com/santanaio)
