@@ -12,10 +12,10 @@
 
 </p>
 
-> Anotações, exercícios e projetos desenvolvidos durante a formação em Engenharia de IA.
+> Anotações, exercícios e projetos desenvolvidos durante a carreira Engenharia de Agentes de IA.
 
 > [!NOTE]
-> Conteúdo da formação [Engenharia de IA](https://www.alura.com.br) da Alura, organizado por nível.
+> Conteúdo da carreira [Engenharia de Agentes de IA](https://www.alura.com.br/carreiras/engenharia-de-ia) da Alura, organizado por nível.
 
 ## Trilha
 
