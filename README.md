@@ -1,6 +1,6 @@
 # 🧠 Engenharia de IA — Banco de Aprendizagem
 
-Repositório pessoal com meu histórico de estudos, anotações e projetos da formação em **Engenharia de IA**, organizado por níveis e módulos (no estilo da trilha da Trybe).
+Repositório pessoal com meu histórico de estudos, anotações e projetos da formação [**Engenharia de IA** da Alura](https://www.alura.com.br), organizado por níveis e módulos conforme a trilha do curso.
 
 ## 📊 Progresso
 
