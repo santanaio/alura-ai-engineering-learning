@@ -1,21 +1,10 @@
-# ✈️ Travel Itinerary com LangChain
+# ✈️ travel-itinerary
 
-> Módulo: [Nível 1 › 01 - LangChain e Python](../README.md)
+Gera roteiros de viagem para famílias usando LangChain (`PromptTemplate` + `ChatOpenAI`) com um LLM rodando localmente. Ainda está em construção.
 
-**Status:** 🚧 Em andamento
+## Rodando
 
-Gerador de roteiros de viagem usando **LangChain** (`PromptTemplate` + `ChatOpenAI`) apontando para um LLM local com API compatível com OpenAI.
-
-## Stack
-
-- Python 3.12 + [uv](https://docs.astral.sh/uv/)
-- `langchain`, `langchain-openai`, `langgraph`, `pypdf`, `dotenv`
-
-## Como rodar
-
-```bash
-cd 01-nivel-1-agentes-rag/01-langchain-e-python/travel-itinerary
-```
+Precisa do [uv](https://docs.astral.sh/uv/) e de um servidor de LLM compatível com a API da OpenAI.
 
 ```bash
 uv sync
@@ -25,9 +14,4 @@ uv sync
 uv run python connector/conn.py
 ```
 
-Variáveis de ambiente opcionais (`.env`):
-
-| Variável | Padrão |
-|---|---|
-| `LOCAL_LLM_URL` | `http://localhost:1235/v1` |
-| `LLM_API_KEY` | `local` |
+Por padrão ele usa `http://localhost:1235/v1`. Para trocar, defina `LOCAL_LLM_URL` e `LLM_API_KEY` num `.env`.

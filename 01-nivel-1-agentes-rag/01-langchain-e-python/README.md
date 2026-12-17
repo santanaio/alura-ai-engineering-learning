@@ -1,15 +1,7 @@
-# 01 - LangChain e Python
+# LangChain e Python
 
-> Criando ferramentas com a OpenAI
+Primeiro contato com o LangChain: prompt templates, modelos de chat e como plugar um LLM (inclusive um local, via API compatível com OpenAI).
 
-**Status:** 🚧 Em andamento
+## Projetos
 
-## 📝 Anotações
-
-_Conceitos-chave, resumos e links úteis do módulo._
-
-## 💻 Projetos e exercícios
-
-- [`travel-itinerary`](./travel-itinerary) — Gerador de roteiros de viagem com LangChain + LLM local (API compatível com OpenAI)
-
-[⬅ Voltar para Nível 1](../README.md)
+- [travel-itinerary](./travel-itinerary): gera um roteiro de viagem a partir de quantos dias e quantas crianças

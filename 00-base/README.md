@@ -1,10 +1,6 @@
-# Base - Primeiros passos em programação para IA
+# Base: primeiros passos em programação para IA
 
-Fundamentos da computação, lógica e Python, com primeiras automações e uso de APIs de IA como OpenAI e Gemini.
+Os fundamentos: pensamento computacional, lógica e Python, com as primeiras automações e chamadas às APIs da OpenAI e do Gemini. Já concluí essa parte e não guardei material dela aqui.
 
-| # | Módulo | Tema | Status |
-|---|---|---|---|
-| 01 | [Pensamento computacional](./01-pensamento-computacional) | Fundamentos da computação e lógica de programação | ✅ Concluído |
-| 02 | [Python](./02-python) | Inteligência Artificial Aplicada | ✅ Concluído |
-
-[⬅ Voltar ao início](../README.md)
+- [x] Pensamento computacional: fundamentos da computação e lógica de programação
+- [x] Python: Inteligência Artificial Aplicada
