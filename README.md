@@ -21,52 +21,52 @@
 
 ✅ concluído · 🚧 em andamento · ⬜ não iniciado
 
-### Base
+### [Base](./base)
 
 | | Módulo |
 | :---: | --- |
-| ✅ | [Pensamento computacional](./00-base/01-pensamento-computacional) |
-| ✅ | [Python](./00-base/02-python) |
+| ✅ | Pensamento computacional |
+| ✅ | Python |
 
-### Nível 1 · Agentes inteligentes com RAG
-
-| | Módulo |
-| :---: | --- |
-| 🚧 | [LangChain e Python](./01-nivel-1-agentes-rag/01-langchain-e-python) |
-| ⬜ | [Arquiteturas RAG com LLMs](./01-nivel-1-agentes-rag/02-arquiteturas-rag-com-llms) |
-| ⬜ | [Técnicas avançadas de RAG](./01-nivel-1-agentes-rag/03-tecnicas-avancadas-de-rag) |
-| ⬜ | [LangGraph](./01-nivel-1-agentes-rag/04-langgraph) |
-| ⬜ | [Protocolos de agentes (MCP, A2A, AG-UI e BFA)](./01-nivel-1-agentes-rag/05-protocolos-de-agentes) |
-| ⬜ | [Clusterização](./01-nivel-1-agentes-rag/06-clusterizacao) |
-| ⬜ | [NLP](./01-nivel-1-agentes-rag/07-nlp) |
-| ⬜ | [Checkpoint](./01-nivel-1-agentes-rag/08-checkpoint) |
-
-### Nível 2 · Machine Learning, Deep Learning e Fine Tuning
+### [Nível 1 · Agentes inteligentes com RAG](./nivel-1-agentes-rag)
 
 | | Módulo |
 | :---: | --- |
-| ⬜ | [Redes neurais](./02-nivel-2-ml-deep-learning/01-redes-neurais) |
-| ⬜ | [Treinando uma rede neural](./02-nivel-2-ml-deep-learning/02-treinando-uma-rede-neural) |
-| ⬜ | [Redes neurais recorrentes](./02-nivel-2-ml-deep-learning/03-redes-neurais-recorrentes) |
-| ⬜ | [Redes neurais convolucionais](./02-nivel-2-ml-deep-learning/04-redes-neurais-convolucionais) |
-| ⬜ | [Hugging Face](./02-nivel-2-ml-deep-learning/05-hugging-face) |
-| ⬜ | [Modelos de difusão](./02-nivel-2-ml-deep-learning/06-modelos-de-difusao) |
-| ⬜ | [Transformers](./02-nivel-2-ml-deep-learning/07-transformers) |
-| ⬜ | [Checkpoint](./02-nivel-2-ml-deep-learning/08-checkpoint) |
+| 🚧 | LangChain e Python |
+| ⬜ | Arquiteturas RAG com LLMs |
+| ⬜ | Técnicas avançadas de RAG |
+| ⬜ | LangGraph |
+| ⬜ | Protocolos de agentes (MCP, A2A, AG-UI e BFA) |
+| ⬜ | Clusterização |
+| ⬜ | NLP |
+| ⬜ | Checkpoint |
 
-### Nível 3 · MLOps
+### [Nível 2 · Machine Learning, Deep Learning e Fine Tuning](./nivel-2-ml-deep-learning)
 
 | | Módulo |
 | :---: | --- |
-| ⬜ | [Inteligência artificial: preparação para o mercado](./03-nivel-3-mlops/01-ia-preparacao-para-o-mercado) |
-| ⬜ | [Empreendendo com IA](./03-nivel-3-mlops/02-empreendendo-com-ia) |
-| ⬜ | [Observabilidade para LLMs](./03-nivel-3-mlops/03-observabilidade-para-llms) |
-| ⬜ | [Pipelines de IA em cloud](./03-nivel-3-mlops/04-pipelines-de-ia-em-cloud) |
-| ⬜ | [MLFlow](./03-nivel-3-mlops/05-mlflow) |
-| ⬜ | [Integração contínua para LLMs](./03-nivel-3-mlops/06-integracao-continua-para-llms) |
-| ⬜ | [Data Science](./03-nivel-3-mlops/07-data-science) |
-| ⬜ | [Hugging Face: transfer learning](./03-nivel-3-mlops/08-hugging-face-transfer-learning) |
-| ⬜ | [Checkpoint](./03-nivel-3-mlops/09-checkpoint) |
+| ⬜ | Redes neurais |
+| ⬜ | Treinando uma rede neural |
+| ⬜ | Redes neurais recorrentes |
+| ⬜ | Redes neurais convolucionais |
+| ⬜ | Hugging Face |
+| ⬜ | Modelos de difusão |
+| ⬜ | Transformers |
+| ⬜ | Checkpoint |
+
+### [Nível 3 · MLOps](./nivel-3-mlops)
+
+| | Módulo |
+| :---: | --- |
+| ⬜ | Inteligência artificial: preparação para o mercado |
+| ⬜ | Empreendendo com IA |
+| ⬜ | Observabilidade para LLMs |
+| ⬜ | Pipelines de IA em cloud |
+| ⬜ | MLFlow |
+| ⬜ | Integração contínua para LLMs |
+| ⬜ | Data Science |
+| ⬜ | Hugging Face: transfer learning |
+| ⬜ | Checkpoint |
 
 ## Como executar
 

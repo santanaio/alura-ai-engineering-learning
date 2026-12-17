@@ -1,3 +1,0 @@
-# Checkpoint
-
-Ainda não iniciado.
