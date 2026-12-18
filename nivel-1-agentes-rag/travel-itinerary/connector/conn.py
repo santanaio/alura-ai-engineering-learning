@@ -1,8 +1,9 @@
 import os
 
 from dotenv import load_dotenv
-from langchain_openai import ChatOpenAI
+from langchain_core.output_parsers import StrOutputParser
 from langchain_core.prompts import PromptTemplate
+from langchain_openai import ChatOpenAI
 
 load_dotenv()
 
@@ -13,9 +14,9 @@ def load_settings():
 
     prompt_template = PromptTemplate(
         template="""
-        Crie um roteiro de viagem de {travel_days} dias, 
-        para uma família com {childs_quantity} crianças.
-        """
+        Sugira uma cidade dado o meu interesse por {interest}.
+        """,
+        input_variables=["interest"],
     )
 
     model = ChatOpenAI(
@@ -32,13 +33,8 @@ def load_settings():
 
 model, prompt_template = load_settings()
 
-travel_days = 7
-childs_quantity = 3
+chain = prompt_template | model | StrOutputParser()
 
-prompt = prompt_template.format(
-    travel_days=travel_days, childs_quantity=childs_quantity
-)
-
-res = model.invoke(prompt)
+res = chain.invoke({"interest": "praias"})
 
 print(res)
